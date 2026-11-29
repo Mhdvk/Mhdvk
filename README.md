@@ -42,3 +42,9 @@
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mhdvk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   <img height="180" src="https://streak-stats.demolab.com/?user=Mhdvk&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </div>
+
+<h2 align="center">📈 Contribution Graph</h2>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Mhdvk/Mhdvk/main/assets/contribution-graph.svg" alt="Contribution graph" />
+</div>
