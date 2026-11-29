@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Muhammad Mahdavikia Abdillah</h1>
-  <p><b>Backend & Web Developer</b> · D4 Informatics Engineering Student at PENS</p>
+  <p><b>Backend & Web Developer</b> | D4 Informatics Engineering Student at PENS</p>
   <p>I build APIs, dashboards, and data-driven web applications.</p>
   <p>Surabaya, Indonesia</p>
 </div>
@@ -18,9 +18,9 @@
 </p>
 <p align="center">Also used: Leaflet · Recharts · REST API · Railway · Cloud Run · Hoppscotch/OpenAPI</p>
 <h2 align="center">🚀 Featured Projects</h2>
-Carbon Tracker — Full-stack web app for exploring carbon and deforestation data with maps, filters, regional comparisons, and charts. Built with Next.js, React, TypeScript, Tailwind CSS, Leaflet, Recharts, and PostgreSQL.
-Eclipse IDS Backend API — FastAPI backend for a CNN-based network intrusion detection dashboard. I worked on the backend API and Neon PostgreSQL database; the service is deployed on Railway. Live API docs
-Room Borrowing Management System — Web app for room booking with CRUD, booking history, and an approve/reject workflow. Backend: ASP.NET Core + EF Core + SQLite. Frontend: React + TypeScript + Vite. Backend · Frontend
+<p><strong><a href="https://github.com/Mhdvk/carbon-tracker-app">Carbon Tracker</a></strong> — Full-stack web app for exploring carbon and deforestation data with maps, filters, regional comparisons, and charts. Built with Next.js, React, TypeScript, Tailwind CSS, Leaflet, Recharts, and PostgreSQL.</p>
+<p><strong><a href="https://github.com/Mhdvk/eclipse-backend">Eclipse IDS Backend API</a></strong> — FastAPI backend for a CNN-based network intrusion detection dashboard. I worked on the backend API and Neon PostgreSQL database; the service is deployed on Railway. <a href="https://eclipse-backend-production.up.railway.app/docs">Live API docs</a>.</p>
+<p><strong>Room Borrowing Management System</strong> — Web app for room booking with CRUD, booking history, and an approve/reject workflow. Backend: ASP.NET Core + EF Core + SQLite. Frontend: React + TypeScript + Vite. <a href="https://github.com/Mhdvk/2026-manajemenruangan-backend">Backend</a> · <a href="https://github.com/Mhdvk/2026-manajemenruangan-frontend">Frontend</a>.</p>
 <h2 align="center">📊 GitHub Stats</h2>
 <div align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mhdvk&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
