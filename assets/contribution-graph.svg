@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+  <title id="title">Contribution graph placeholder</title>
+  <desc id="desc">Run the Update contribution graph workflow once to generate the real graph.</desc>
+  <rect x="1" y="1" width="998" height="318" rx="14" fill="#161b22" stroke="#30363d"/>
+  <text x="500" y="145" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="24" font-weight="600" fill="#e6edf3">Contribution Graph</text>
+  <text x="500" y="180" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" fill="#8b949e">Run the “Update contribution graph” workflow once to generate this graph.</text>
+</svg>
